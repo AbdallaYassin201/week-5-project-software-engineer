@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Profile</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+<main>
+    <h2>User Profile</h2>
+    <p>Name: {{ user.username }}</p>
+    <p>Email: {{ user.email }}</p>
+    <p>Phone: {{ user.phone or 'Not provided' }}</p>
+    <p>Age: {{ user.age or 'Not provided' }}</p>
+    <p>Major: {{ user.major or 'Not provided' }}</p>
+    <p><a href="/courses">View Courses</a></p>
+</main>
+</body>
+</html>
